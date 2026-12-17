@@ -20,9 +20,10 @@ async function main() {
   // Seed Projects
   const projects = [
     {
-      title: 'MarmarArts',
-      description: 'Full-stack e-commerce site built and launched for a Kelowna artist, with Clerk authentication and Cloudinary image management. Features multi-item Stripe checkout, cart reservations with automatic expiry, a two-stage payment flow for commissions, and digital delivery through signed URLs with watermarking to protect original files.',
-      techStack: ['Next.js', 'TypeScript', 'Tailwind CSS', 'PostgreSQL', 'Prisma', 'Stripe', 'Clerk', 'Cloudinary'],
+      title: 'MarmarArt',
+      subtitle: 'E-commerce and booking platform for a Kelowna watercolour artist',
+      description: 'Live platform taking real payments, selling original paintings, prints and digital downloads, booking classes and workshops, and handling commissions with deposit and balance payments. Prices are checked on the server, stock is reduced atomically, and held class seats expire so counts stay correct even when Stripe webhooks arrive late or are retried. A full admin panel lets the artist run the business without touching code, backed by nightly verified backups, uptime monitoring and error alerts.',
+      techStack: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'PostgreSQL', 'Prisma', 'Stripe', 'Clerk', 'Redis', 'Cloudinary', 'Resend', 'Vercel', 'GitHub Actions', 'Docker'],
       githubUrl: null,
       liveUrl: 'https://marmarart.com',
       featured: true,
@@ -140,6 +141,19 @@ async function main() {
       ],
       order: 3,
     },
+    {
+      role: 'Freelance Developer',
+      company: 'Self-employed',
+      location: 'Kelowna, BC',
+      startDate: new Date('2026-07-01'),
+      endDate: null,
+      bullets: [
+        'Built and launched MarmarArt (marmarart.com), a full-stack e-commerce and booking platform for a Kelowna watercolour artist, live and taking real payments through Stripe.',
+        'Built an admin panel so the client runs orders, class bookings, commissions and refunds without touching code.',
+        'Set up nightly verified database backups, uptime monitoring and server error alerts with GitHub Actions and Vercel.',
+      ],
+      order: 4,
+    },
   ];
 
   for (const experience of experiences) {
@@ -160,7 +174,7 @@ async function main() {
     },
     {
       name: 'Frameworks & Tools',
-      skills: ['Next.js', 'Spring Boot', 'Flask', 'React', 'Firebase', 'Docker', 'Git', 'Tailwind', 'JSP', 'Prisma', 'Android', 'Clerk', 'Stripe', 'Google Gemini API', 'OpenWeather API', 'pytest', 'Jest', 'Linux', 'VS Code', 'Claude Code', 'OpenCode', 'GitHub Copilot', 'Cloudinary'],
+      skills: ['Next.js', 'Spring Boot', 'Flask', 'React', 'Firebase', 'Docker', 'Git', 'Tailwind', 'JSP', 'Prisma', 'Android', 'Clerk', 'Stripe', 'Google Gemini API', 'OpenWeather API', 'pytest', 'Jest', 'Linux', 'VS Code', 'Claude Code', 'OpenCode', 'GitHub Copilot', 'Cloudinary', 'Resend'],
     },
     {
       name: 'Cloud & DevOps',
@@ -168,7 +182,7 @@ async function main() {
     },
     {
       name: 'Databases',
-      skills: ['PostgreSQL', 'MySQL', 'SQL Server', 'SQLite', 'Firestore'],
+      skills: ['PostgreSQL', 'MySQL', 'SQL Server', 'SQLite', 'Firestore', 'Redis'],
     },
     {
       name: 'Concepts',

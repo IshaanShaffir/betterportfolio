@@ -4,7 +4,7 @@ export const PROJECT_IMAGES: Record<
   string,
   { src: string; fit?: "cover" | "contain" }
 > = {
-  MarmarArts: { src: "/projects/marmararts.jpg" },
+  MarmarArt: { src: "/projects/marmarart.jpg" },
   WeatherCast: { src: "/projects/weathercast.jpg" },
   "Dynamic Portfolio Website": { src: "/projects/portfolio.jpg" },
   "PEWPEWPANIC!": { src: "/projects/pewpewpanic.png", fit: "contain" },
